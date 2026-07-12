@@ -1,3 +1,31 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ink text-neutral-200 font-sans antialiased;
+  }
+  ::selection {
+    @apply bg-blood text-white;
+  }
+}
+
+@layer utilities {
+  .hazard-stripes {
+    background-image: repeating-linear-gradient(
+      45deg,
+      #e11414 0,
+      #e11414 18px,
+      #0a0a0a 18px,
+      #0a0a0a 36px
+    );
+  }
+  .text-stroke {
+    -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.14);
+    color: transparent;
+  }
+}
